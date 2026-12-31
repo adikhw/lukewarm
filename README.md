@@ -92,7 +92,9 @@ Skor test jauh lebih rendah. Salah satu kemungkinan sebabnya: test seimbang (208
 | Model | F1 |
 |---|---|
 | TF-IDF + Logistic Regression | 0.54 |
-| IndoBERT (2 epoch) | 0.584 |
+| IndoBERT (lr 1e-5, ambang 0.35) | 0.642 |
+
+Di data test, IndoBERT mendapat F1 0.606 dengan ambang yang sama. Ambang dipilih dari validation, jadi skor 0.642 agak optimis dan skor test lebih menggambarkan kemampuan aslinya.
 
 `classify` masih memakai TF-IDF + Logistic Regression. IndoBERT baru dipakai sebagai pembanding.
 
